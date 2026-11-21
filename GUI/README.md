@@ -64,3 +64,5 @@ A simple desktop application built with **Java Swing** and **AWT** to record, ca
 ├── AplikasiTugas.java
 └── README.md
 ```
+## Screenshot
+![Application Screenshot](image.png)
